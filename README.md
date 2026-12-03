@@ -36,11 +36,6 @@ Git & GitHub, Docker, Docker Compose, Pytest, Alembic
 - Implemented task management and photo gallery features.
 - Used IndexedDB for photo storage.
 
-### 3. SocialConnect — Coming Soon
-- Full-stack social media application.
-- React, FastAPI, MySQL and SQLAlchemy.
-- Planned features: posts, likes, comments, follows and notifications.
-
 ---
 
 ## 📚 Currently Learning
